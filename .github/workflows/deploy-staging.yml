@@ -9,8 +9,8 @@ env:
   ###############################################
   ### Replace <username> with GitHub username ###
   ###############################################
-  DOCKER_IMAGE_NAME: linucas-azure-ttt
-  AZURE_WEBAPP_NAME: linucas-ttt-app
+  DOCKER_IMAGE_NAME: lucasmat7-azure-ttt
+  AZURE_WEBAPP_NAME: lucasmat7-ttt-app
   ###############################################
 
 jobs:
